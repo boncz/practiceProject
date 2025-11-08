@@ -1,0 +1,144 @@
+
+/*tutorial found at https://youtu.be/0mYbVEBsMh8?si=VaoW_xsF02sTKAi- */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family:serif;
+    text-align: center;
+}
+
+section {
+    padding: 80px 0;
+    border-bottom: 4px solid #d1c6b3;
+}
+
+.information {
+    background-color: rgb(161, 192, 192);
+}
+
+.wrapper {
+    width: 90%;
+    margin: 0 auto;
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(17, 18, 18);
+    position:fixed;
+    z-index: 1000;
+}
+
+.logo {
+    width: 30%;
+    float: left;
+    text-align: left;
+    line-height: 100px;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.logo img {
+    height: 80px;
+    vertical-align: middle;
+    padding-bottom: 15px;
+    margin-right: 5px;
+}
+
+.logo a {
+    text-decoration: none;
+    font-size: 40px;
+    font-family:serif;
+    color: beige;
+    letter-spacing: 4px;
+}
+
+nav {
+    float: right;
+    line-height: 100px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: serif;
+    letter-spacing: 4px;
+    font-size: 20px;
+    color: beige;
+    padding: 36px 10px;
+    margin: 0 1px;
+}
+
+nav a:hover {
+    background-color: rgb(81, 83, 83);
+    color: rgb(161, 192, 192);
+    font-weight: 700;
+}
+
+.banner-area {
+    background-image: url(images/raul-varzar-1l2waV8glIQ-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    top: 100px;
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+}
+
+.banner-area:after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(139, 172, 185);
+    opacity: 0.25;
+    z-index: -1;
+}
+
+
+.content-area {
+    width: 100%;
+    height: 800px;
+    position: relative;
+    background-color:blanchedalmond;
+    top: 750px;
+}
+
+.content-area h2 {
+    font-size: 60px;
+    margin: 0;
+    padding-top: 30px;
+    letter-spacing: 4px;
+}
+
+.content-area p {
+    padding: 2% 0;
+    line-height: 25px;
+    text-align: justify;
+}
+
+.gallery {
+    background-color: #f3efe7;
+    padding: 10px;
+}
+
+.volunteer-info {
+    background-color: #e9dcc8;
+}
+
+.gallery img {
+    width: 375px;
+    height: 375px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 10px;
+}
